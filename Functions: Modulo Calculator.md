@@ -24,6 +24,8 @@ result(a, b)
 ```
 10
 3
+
+1
 ```
 ## Result
 Thus the Python program that defines a function which accepts two values and returns their modulo using the `%` operator is written.
